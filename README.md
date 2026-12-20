@@ -2,7 +2,7 @@
 
 A from-scratch causal discovery workstation built with **Python**, **NumPy**, **SciPy**, **Matplotlib**, and **Streamlit** implementing **NOTEARS** (*Non-combinatorial Optimization via Trace Exponential and Augmented lagRangian for Structure learning*) to recover directed acyclic graphs (DAGs) from observational data via continuous matrix-exponential acyclicity constraints ($h(W) = \mathrm{tr}(e^{W \odot W}) - d = 0$).
 
-🚀 **Live Demo:** [Try the NOTEARS Causal Discovery Lab Here](TU_ENLACE_DE_STREAMLIT)
+🚀 **Live Demo:** [Try the NOTEARS Causal Discovery Lab Here](https://oscar-notears-dag-lab.streamlit.app/)
 
 ## Modular NOTEARS Causal Discovery Architecture
 ```mermaid
